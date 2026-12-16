@@ -1,0 +1,160 @@
+{
+  "brand": "Dapur Safa Catering",
+  "wilayah": "Cilegon & Serang, Banten",
+  "terakhirDiperbarui": "2026-12-15",
+  "menuVariasi": [
+    {
+      "id": "MENU-NB01",
+      "nama": "Nasi Box Ayam Bakar Madu",
+      "kategori": "Nasi Box",
+      "harga": 28000,
+      "minimalPorsi": 10,
+      "deskripsi": "Nasi putih bungkus kertas rapi dengan paha ayam bakar oles madu berbumbu karamel, tahu dan tempe goreng bumbu, irisan timun segar, serta sambal merah spesial.",
+      "komposisi": [
+        "Nasi Putih Bungkus Rapi",
+        "Ayam Bakar Madu (Paha)",
+        "Tahu & Tempe Goreng Bumbu",
+        "Lalapan Timun Segar",
+        "Sambal Merah Spesial"
+      ],
+      "gambar": "src/assets/images/nasi_ayam_bakar_madu_3cb5b12b.jpeg",
+      "unggulan": true
+    },
+    {
+      "id": "MENU-NB02",
+      "nama": "Nasi Box Ayam Serundeng Spesial",
+      "kategori": "Nasi Box",
+      "harga": 25000,
+      "minimalPorsi": 10,
+      "deskripsi": "Sajian nasi putih tabur bawang goreng dengan ayam goreng berselimut serundeng kelapa renyah, tempe goreng gurih, lalapan segar, dan sambal bromo pedas nikmat.",
+      "komposisi": [
+        "Nasi Putih Bawang Goreng",
+        "Ayam Goreng Serundeng Kelapa",
+        "Tempe Goreng Gurih",
+        "Lalapan Timun & Sayur Segar",
+        "Sambal Bromo"
+      ],
+      "gambar": "src/assets/images/nasi_ayam_goreng_serundeng_a0fd7cef.jpg",
+      "unggulan": false
+    },
+    {
+      "id": "MENU-NB03",
+      "nama": "Nasi Box Empal Gentong & Paru",
+      "kategori": "Nasi Box",
+      "harga": 38000,
+      "minimalPorsi": 10,
+      "deskripsi": "Box kraft eksklusif berisi nasi bungkus daun pisang, kuah empal gentong hangat dalam wadah tertutup, paru dan empal goreng, kering teri balado, tempe tahu, buah jeruk, serta sambal cup.",
+      "komposisi": [
+        "Nasi Bungkus Daun Pisang",
+        "Kuah Empal Gentong Hangat",
+        "Paru & Empal Sapi Goreng",
+        "Kering Teri Balado, Tahu & Tempe",
+        "Buah Jeruk, Lalapan & Sambal Cup"
+      ],
+      "gambar": "src/assets/images/nasi_empal_gentong_paru_ea95aeb7.jpg",
+      "unggulan": true
+    },
+    {
+      "id": "MENU-PR01",
+      "nama": "Prasmanan Nusantara Klasik",
+      "kategori": "Prasmanan",
+      "harga": 55000,
+      "minimalPorsi": 30,
+      "deskripsi": "Jamuan buffet bergaya tradisional dengan penyajian mangkuk tembikar autentik, menyajikan aneka lauk Nusantara hangat, bihun goreng, tumis sayuran hijau, serta dekorasi buah tropis.",
+      "komposisi": [
+        "Nasi Putih & Pilihan Lauk Daging",
+        "Bihun Goreng & Urap Sayur Segar",
+        "Tumis Buncis & Aneka Lalapan",
+        "Tahu, Tempe & Sambal Nusantara",
+        "Buah Tropis & Tata Gerabah Klasik"
+      ],
+      "gambar": "src/assets/images/prasmanan_nusantara_klasik_269d8ccf.jpg",
+      "unggulan": true
+    },
+    {
+      "id": "MENU-PR02",
+      "nama": "Prasmanan Syukuran & Tumpeng",
+      "kategori": "Prasmanan",
+      "harga": 62000,
+      "minimalPorsi": 30,
+      "deskripsi": "Tampah besar anyaman bambu beralas daun pisang dengan tiga tumpeng nasi kuning bertingkat, dilengkapi ayam suwir serundeng, daging bumbu gelap, udang balado, telur rebus, dan tempe goreng tepung.",
+      "komposisi": [
+        "Tumpeng Nasi Kuning Bertingkat",
+        "Ayam Suwir Serundeng & Daging Bumbu",
+        "Udang Balado & Sambal Goreng Ati",
+        "Telur Rebus & Oseng Cabai Merah",
+        "Tempe Goreng Tepung & Selada Segar"
+      ],
+      "gambar": "src/assets/images/prasmanan_syukuran_tumpeng_abcfd555.jpg",
+      "unggulan": false
+    },
+    {
+      "id": "MENU-PR03",
+      "nama": "Prasmanan Korporat & Dessert Table",
+      "kategori": "Prasmanan",
+      "harga": 68000,
+      "minimalPorsi": 30,
+      "deskripsi": "Penataan meja buffet modern bergaya hotel untuk acara korporat dan tamu VIP, menyajikan pannacotta gelas berhias bunga edible, whole cake premium, serta mousse tartlet di nampan slate.",
+      "komposisi": [
+        "Pudding Gelas Lapis Bunga Edible",
+        "Red Velvet & Chocolate Whole Cake",
+        "Taro Mousse Tartlet Nampan Slate",
+        "Parfait Gelas Karamel & Mangga",
+        "Tata Meja Buffet Eksekutif Hotel"
+      ],
+      "gambar": "src/assets/images/prasmanan_korporat_eksekutif_c2b79cd0.jpg",
+      "unggulan": false
+    },
+    {
+      "id": "MENU-SB01",
+      "nama": "Snack Box Brunch & Sandwich",
+      "kategori": "Snack Box",
+      "harga": 30000,
+      "minimalPorsi": 15,
+      "deskripsi": "Kotak kudapan ganda bergaya brunch berisi club sandwich tomat telur, egg tart puff pastry keemasan, sayap ayam panggang, potato wedges sosis, salad udang telur, dan cup buah segar.",
+      "komposisi": [
+        "Club Sandwich Tomat, Selada & Telur",
+        "Egg Tart Puff Pastry Keemasan",
+        "Sayap Ayam Panggang & Potato Wedges Sosis",
+        "Salad Udang, Alpukat & Telur Rebus",
+        "Cup Buah Segar, Anggur & Stroberi"
+      ],
+      "gambar": "src/assets/images/download__10__05d091da.jpg",
+      "unggulan": true
+    },
+    {
+      "id": "MENU-SB02",
+      "nama": "Snack Box Patisserie & Buah VIP",
+      "kategori": "Snack Box",
+      "harga": 35000,
+      "minimalPorsi": 15,
+      "deskripsi": "Sajian dessert box cantik untuk tamu VIP, memadukan tartlet stroberi dan blueberry, mini cake krim matcha berhias bunga, dessert cup berry, hakau kukus, serta potongan mangga dan stroberi segar.",
+      "komposisi": [
+        "Strawberry & Blueberry Cream Tartlet",
+        "Mini Matcha Cream Cake Hias Bunga",
+        "Berry Mousse Cup & Biskuit Krim",
+        "Hakau Dimsum Kukus Segar",
+        "Potongan Mangga, Stroberi & Raspberry"
+      ],
+      "gambar": "src/assets/images/download__11__0afc0da4.jpg",
+      "unggulan": false
+    },
+    {
+      "id": "MENU-SB03",
+      "nama": "Bento Box Eksekutif Spesial",
+      "kategori": "Nasi Box",
+      "harga": 45000,
+      "minimalPorsi": 10,
+      "deskripsi": "Kotak bento hitam bersekat rapi berisi nasi furikake telur setengah matang, beef patty keju saus demiglace, udang tumis paprika, tamagoyaki, sosis panggang, nugget bintang, dan tumis sayur wijen.",
+      "komposisi": [
+        "Nasi Furikake & Telur Rebus Bumbu",
+        "Beef Patty Keju Saus Demiglace",
+        "Udang Tumis Paprika Segar",
+        "Tamagoyaki, Sosis & Chicken Nugget",
+        "Tumis Sayur Buncis & Kimchi Wijen"
+      ],
+      "gambar": "src/assets/images/download__9__00ddfa34.jpg",
+      "unggulan": false
+    }
+  ]
+}

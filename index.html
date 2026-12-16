@@ -1,0 +1,1225 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dapur Safa Catering — Pemesanan Katering Nusantara Cilegon &amp; Serang</title>
+    <meta
+      name="description"
+      content="Layanan pemesanan katering Nusantara higienis, lezat, dan terpercaya untuk acara kantor, seminar, dan hajatan di area Cilegon & Serang."
+    />
+    <meta property="og:title" content="Dapur Safa Catering" />
+    <meta
+      property="og:description"
+      content="Layanan pemesanan katering Nusantara higienis, lezat, dan terpercaya untuk acara kantor, seminar, dan hajatan di area Cilegon & Serang."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Import Font Plus Jakarta Sans dari Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet Eksternal Terpisah -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- jQuery 3.7.1 via CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+    <!-- Logika JavaScript & jQuery Eksternal Terpisah -->
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- 1. Navigasi Utama 3-Zona (Brand — Nav Links — Primary CTA) -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#beranda" class="brand-logo">Dapur Safa Catering</a>
+
+        <nav id="main-nav" class="main-nav" aria-label="Navigasi utama">
+          <ul class="nav-list">
+            <li><a href="#beranda" class="nav-link active">Beranda</a></li>
+            <li><a href="#paket" class="nav-link">Paket &amp; Menu</a></li>
+            <li><a href="#keunggulan" class="nav-link">Standar Dapur</a></li>
+            <li><a href="#form-pemesanan" class="nav-link">Form Pemesanan</a></li>
+            <li><a href="#daftar-pesanan" class="nav-link">Daftar Pesanan</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#form-pemesanan" class="btn btn-primary header-cta">Pesan Sekarang</a>
+          <button
+            type="button"
+            id="nav-toggle"
+            class="nav-toggle"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="Buka menu navigasi"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- 2. Hero Section Split Asymmetric -->
+      <section id="beranda" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="hero-kicker anim-hero-badge">Katering Nusantara · Cilegon &amp; Serang</span>
+            <h1 class="hero-title anim-hero-title">
+              Sajian Katering Nusantara Hangat, Higienis, dan Tepat Waktu!
+            </h1>
+            <p class="hero-subtitle">
+              Melayani kebutuhan Nasi Box, Snack Box, dan Prasmanan untuk rapat kantor, seminar
+              kampus, hingga hajatan keluarga dengan bumbu otentik dan standar dapur higienis.
+            </p>
+
+            <div class="hero-actions anim-hero-cta">
+              <a href="#menu-ajax" class="btn btn-amber">Lihat Daftar Menu</a>
+              <a href="#form-pemesanan" class="btn btn-primary">Pesan Katering Sekarang</a>
+            </div>
+
+            <div class="hero-quick-links">
+              <a href="#kontak" class="quick-link-chip">Gratis Antar Cilegon–Serang</a>
+              <a href="#form-pemesanan" class="quick-link-chip">Diskon Otomatis s.d. 15%</a>
+            </div>
+
+            <div class="hero-trust-strip" aria-label="Ringkasan layanan Dapur Safa Catering">
+              <div class="hero-trust-item">
+                <strong class="tabular-nums">4.9 / 5</strong>
+                <span>500+ Acara Terlayani</span>
+              </div>
+              <div class="hero-trust-item">
+                <strong class="tabular-nums">06.00 – 20.00</strong>
+                <span>Produksi Segar Harian</span>
+              </div>
+              <div class="hero-trust-item">
+                <strong>Cilegon &amp; Serang</strong>
+                <span>Minimal 10 Porsi</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-visual-wrapper">
+            <div class="hero-top-note">
+              <span class="note-overline">Dapur Aktif Harian</span>
+              <strong>Masak Segar Pagi Hari Acara · Halal 100%</strong>
+            </div>
+
+            <figure class="hero-visual-card">
+              <div class="image-frame hero-image-frame">
+                <img
+                  src="src/assets/images/prasmanan_nusantara_klasik_269d8ccf.jpg"
+                  alt="Hidangan katering Nusantara Dapur Safa Catering dengan nasi box, rendang, dan ayam bakar"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                />
+                <div class="image-fallback" style="display: none;">
+                  <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="24" cy="26" r="14"></circle>
+                    <path d="M10 26h28M24 12v-4M18 14l-2-3M30 14l2-3"></path>
+                  </svg>
+                  <span>Sajian Hangat Dapur Safa</span>
+                </div>
+              </div>
+
+              <figcaption class="hero-special-bar">
+                <div class="hero-special-info">
+                  <span class="note-overline">Paket Unggulan Panitia</span>
+                  <h2>Paket Rapat, Nasi Box &amp; Prasmanan</h2>
+                </div>
+                <span class="hero-price-pill tabular-nums">Mulai Rp 25.000 / porsi</span>
+              </figcaption>
+            </figure>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 3. Paket Katering Unggulan (Header Split + 3 Kartu Foto & Harga Pojok) -->
+      <section id="paket" class="section section-peach">
+        <div class="container">
+          <div class="section-split-header">
+            <div class="section-header-copy">
+              <span class="section-kicker">Menu Primadona Terlaris</span>
+              <h2>Paket Katering Rekomendasi Acara Anda</h2>
+              <p class="section-desc">
+                Pilih paket dasar siap saji untuk seminar, rapat instansi, maupun syukuran keluarga.
+                Klik tombol pilih untuk mengisi paket otomatis ke formulir pemesanan.
+              </p>
+            </div>
+            <div class="section-header-actions">
+              <a href="#menu-ajax" class="btn btn-amber">Variasi Menu Lengkap</a>
+              <a href="#form-pemesanan" class="btn btn-white-outline">Racik Menu Custom &rarr;</a>
+            </div>
+          </div>
+
+          <!-- Kontainer diisi dinamis oleh Vanilla JS (createElement & appendChild) -->
+          <div id="package-grid" class="cards-grid-3" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- 4. Standar Dapur & Keunggulan (Asymmetric 1/3 Narrative + 2/3 Showcase Visual) -->
+      <section id="keunggulan" class="section section-surface">
+        <div class="container">
+          <div class="showcase-split">
+            <div class="showcase-copy">
+              <span class="section-kicker">Standar Dapur &amp; Logistik</span>
+              <h2>Solusi Nyata untuk Kekhawatiran Panitia Acara</h2>
+              <p class="section-desc">
+                Kami merancang alur produksi dapur terkalibrasi dan armada antar khusus untuk
+                mencegah kendala keterlambatan, porsi tidak seragam, atau rasa berubah pada pesanan
+                skala besar.
+              </p>
+
+              <dl class="showcase-points">
+                <div>
+                  <dt>Tiba 45 Menit Lebih Awal</dt>
+                  <dd>Kurir internal memetakan rute Cilegon–Serang sebelum jadwal acara dimulai.</dd>
+                </div>
+                <div>
+                  <dt>Takaran Gramasi Terukur</dt>
+                  <dd>Nasi, lauk utama, dan sayur ditimbang per porsi dengan kontrol tiga tahap.</dd>
+                </div>
+                <div>
+                  <dt>Resep Bumbu Segar Harian</dt>
+                  <dd>100% bahan halal tanpa pengawet, konsisten untuk 10 hingga 500+ porsi.</dd>
+                </div>
+              </dl>
+
+              <a href="#form-pemesanan" class="btn btn-amber">Buat Pesanan Sekarang &rarr;</a>
+            </div>
+
+            <div class="showcase-gallery-grid">
+              <article class="showcase-photo-card">
+                <img
+                  src="src/assets/images/nasi_ayam_bakar_madu_3cb5b12b.jpeg"
+                  alt="Pengemasan Nasi Box higienis Dapur Safa Catering"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none';"
+                />
+                <div class="showcase-photo-scrim">
+                  <span class="showcase-photo-tag">Ketepatan Waktu</span>
+                  <h3>Tiba 45 Menit Awal</h3>
+                  <p>Konsumsi tertata rapi sebelum tamu dan peserta memasuki ruangan acara.</p>
+                </div>
+              </article>
+
+              <article class="showcase-photo-card">
+                <img
+                  src="src/assets/images/nasi_empal_gentong_paru_ea95aeb7.jpg"
+                  alt="Takaran lauk seragam pada Paket Rapat Dapur Safa Catering"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none';"
+                />
+                <div class="showcase-photo-scrim">
+                  <span class="showcase-photo-tag">Standar Gramasi</span>
+                  <h3>Porsi Seragam Terukur</h3>
+                  <p>Setiap kotak ditimbang merata sehingga tidak ada porsi yang timpang.</p>
+                </div>
+              </article>
+
+              <article class="showcase-photo-card">
+                <img
+                  src="src/assets/images/prasmanan_syukuran_tumpeng_abcfd555.jpg"
+                  alt="Penyajian prasmanan hangat Dapur Safa Catering"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none';"
+                />
+                <div class="showcase-photo-scrim">
+                  <span class="showcase-photo-tag">Dapur Higienis</span>
+                  <h3>Masak Segar Harian</h3>
+                  <p>Bumbu rempah alami dimasak pagi hari acara dengan bahan halal terjamin.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Variasi Menu Dinamis via AJAX (data.json) -->
+      <section id="menu-ajax" class="section section-cream">
+        <div class="container">
+          <div class="section-split-header">
+            <div class="section-header-copy">
+              <span class="section-kicker">Katalog Interaktif AJAX</span>
+              <h2>Variasi Menu Nusantara</h2>
+              <p class="section-desc">
+                Daftar menu dimuat secara asinkron dari <code>data.json</code> melalui jQuery AJAX
+                tanpa memuat ulang halaman. Klik pesan untuk mengisi langsung ke formulir.
+              </p>
+            </div>
+            <div class="section-header-actions">
+              <button type="button" id="btn-reload-ajax" class="btn btn-white-outline">
+                Segarkan Daftar Menu
+              </button>
+            </div>
+          </div>
+
+          <div class="ajax-controls-bar">
+            <div class="filter-group" role="group" aria-label="Filter kategori menu">
+              <button type="button" class="filter-btn active" data-category="Semua">Semua</button>
+              <button type="button" class="filter-btn" data-category="Nasi Box">Nasi Box</button>
+              <button type="button" class="filter-btn" data-category="Prasmanan">Prasmanan</button>
+              <button type="button" class="filter-btn" data-category="Snack Box">Snack Box</button>
+            </div>
+          </div>
+
+          <div id="ajax-status-banner" class="status-banner status-info" role="status" aria-live="polite">
+            Menyiapkan daftar variasi menu terbaru untuk acara Anda...
+          </div>
+
+          <div id="ajax-menu-grid" class="cards-grid-3" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- 6. Form Pemesanan Interaktif (3 Mode) & Simulator Biaya Real-Time -->
+      <section id="form-pemesanan" class="section section-peach">
+        <div class="container">
+          <div class="section-header-centered">
+            <span class="section-kicker">Formulir Pemesanan Online</span>
+            <h2>Buat Pesanan &amp; Simulasi Biaya</h2>
+            <div class="heading-accent-bar" aria-hidden="true"></div>
+            <p class="section-desc">
+              Pilih mode Paket Katering, Menu Satuan, atau Custom Menu. Estimasi biaya dan diskon
+              otomatis hingga 15% diperbarui langsung di panel sebelah kanan.
+            </p>
+          </div>
+
+          <div id="cara-pesan" class="steps-compact-bar" aria-label="Alur pemesanan tiga langkah">
+            <div class="step-inline-item">
+              <span class="step-index tabular-nums">1</span>
+              <div>
+                <strong>Pilih Mode Menu</strong>
+                <span>Paket, Satuan AJAX, atau Racik Custom</span>
+              </div>
+            </div>
+            <div class="step-inline-item">
+              <span class="step-index tabular-nums">2</span>
+              <div>
+                <strong>Tentukan Layanan &amp; Porsi</strong>
+                <span>Simulasi biaya &amp; diskon s.d. 15% otomatis</span>
+              </div>
+            </div>
+            <div class="step-inline-item">
+              <span class="step-index tabular-nums">3</span>
+              <div>
+                <strong>Simpan &amp; Cetak Nota</strong>
+                <span>Tercatat di localStorage dengan ekspor PDF &amp; QRIS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Banner Notifikasi Validasi (jQuery fadeIn / fadeOut) -->
+          <div
+            id="form-alert-banner"
+            class="alert-banner"
+            role="alert"
+            aria-live="assertive"
+            style="display: none;"
+          >
+            <div class="alert-banner-content">
+              <strong id="alert-title">Informasi Pemesanan</strong>
+              <p id="alert-message"></p>
+              <a
+                id="alert-wa-link"
+                class="alert-wa-action"
+                href="https://wa.me/6287884595684"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="display: none;"
+              >
+                Lanjutkan ke WhatsApp (0878-8459-5684) &rarr;
+              </a>
+            </div>
+            <button type="button" id="btn-close-alert" class="alert-close-btn" aria-label="Tutup notifikasi">
+              &times;
+            </button>
+          </div>
+
+          <div class="order-layout">
+            <!-- Form Pemesanan Utama (3 Mode Layanan) -->
+            <form id="order-form" class="order-form-card" novalidate>
+              <!-- Pemilih 3 Mode Layanan -->
+              <fieldset class="mode-selector-fieldset">
+                <legend class="mode-legend">
+                  Pilih Jenis Pemesanan <span class="required">*</span>
+                </legend>
+                <div class="mode-radio-grid" role="radiogroup" aria-label="Mode Pemesanan Katering">
+                  <label class="mode-option-card is-selected" for="mode-paket">
+                    <input
+                      type="radio"
+                      id="mode-paket"
+                      name="modePesanan"
+                      value="paket"
+                      checked
+                    />
+                    <span class="mode-option-title">Paket Katering</span>
+                    <span class="mode-option-sub">Pilih dari 3 paket unggulan siap saji</span>
+                  </label>
+
+                  <label class="mode-option-card" for="mode-satuan">
+                    <input
+                      type="radio"
+                      id="mode-satuan"
+                      name="modePesanan"
+                      value="satuan"
+                    />
+                    <span class="mode-option-title">Menu Satuan</span>
+                    <span class="mode-option-sub">Pilih langsung dari variasi menu AJAX</span>
+                  </label>
+
+                  <label class="mode-option-card" for="mode-custom">
+                    <input
+                      type="radio"
+                      id="mode-custom"
+                      name="modePesanan"
+                      value="custom"
+                    />
+                    <span class="mode-option-title">Custom Menu</span>
+                    <span class="mode-option-sub">Racik sendiri karbohidrat, lauk &amp; minuman</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <!-- Panel Opsi A: Paket Katering -->
+              <div id="panel-mode-paket" class="mode-panel">
+                <div class="form-group">
+                  <label for="paket-pesanan">Pilihan Paket Katering <span class="required">*</span></label>
+                  <select id="paket-pesanan" name="paketPesanan">
+                    <option value="">-- Pilih Paket Katering --</option>
+                  </select>
+                  <span class="field-hint">Harga satuan mengikuti paket unggulan yang dipilih.</span>
+                  <span class="field-error" id="error-paket" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <!-- Panel Opsi B: Menu Satuan (Dari Variasi Menu AJAX) -->
+              <div id="panel-mode-satuan" class="mode-panel" style="display: none;">
+                <div class="form-group">
+                  <label for="menu-satuan-select">Pilihan Menu Satuan (AJAX) <span class="required">*</span></label>
+                  <select id="menu-satuan-select" name="menuSatuan">
+                    <option value="">-- Pilih Menu dari Variasi Menu --</option>
+                  </select>
+                  <span class="field-hint">Anda juga dapat menekan tombol "Pesan Menu Ini" pada kartu katalog di atas.</span>
+                  <span class="field-error" id="error-satuan" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <!-- Panel Opsi C: Custom Menu (Racik Menu Sendiri via Checkbox + .slideDown()) -->
+              <div id="panel-mode-custom" class="mode-panel custom-menu-panel" style="display: none;">
+                <div class="custom-panel-header">
+                  <div>
+                    <strong>Racik Komposisi Menu Custom Anda</strong>
+                    <span>Wajib memilih minimal 1 Lauk Utama. Harga otomatis dijumlahkan per porsi.</span>
+                  </div>
+                  <div class="custom-unit-badge tabular-nums">
+                    Harga Custom: <strong id="custom-harga-per-porsi">Rp 0</strong> / porsi
+                  </div>
+                </div>
+
+                <div class="custom-groups-grid">
+                  <div class="custom-group-box">
+                    <h4>Karbohidrat</h4>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="karbohidrat" data-nama="Nasi Putih" value="5000" />
+                      <span class="check-label">Nasi Putih</span>
+                      <span class="check-price tabular-nums">Rp 5.000</span>
+                    </label>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="karbohidrat" data-nama="Nasi Liwet" value="8000" />
+                      <span class="check-label">Nasi Liwet</span>
+                      <span class="check-price tabular-nums">Rp 8.000</span>
+                    </label>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="karbohidrat" data-nama="Nasi Kebuli" value="12000" />
+                      <span class="check-label">Nasi Kebuli</span>
+                      <span class="check-price tabular-nums">Rp 12.000</span>
+                    </label>
+                  </div>
+
+                  <div class="custom-group-box">
+                    <h4>Lauk Utama <span class="required">*</span></h4>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="lauk" data-nama="Ayam Bakar Madu" value="14000" />
+                      <span class="check-label">Ayam Bakar Madu</span>
+                      <span class="check-price tabular-nums">Rp 14.000</span>
+                    </label>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="lauk" data-nama="Rendang Daging" value="22000" />
+                      <span class="check-label">Rendang Daging</span>
+                      <span class="check-price tabular-nums">Rp 22.000</span>
+                    </label>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="lauk" data-nama="Kakap Asam Manis" value="18000" />
+                      <span class="check-label">Kakap Asam Manis</span>
+                      <span class="check-price tabular-nums">Rp 18.000</span>
+                    </label>
+                  </div>
+
+                  <div class="custom-group-box">
+                    <h4>Sayur &amp; Pendamping</h4>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="sayur" data-nama="Capcay Goreng" value="6000" />
+                      <span class="check-label">Capcay Goreng</span>
+                      <span class="check-price tabular-nums">Rp 6.000</span>
+                    </label>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="sayur" data-nama="Tumis Buncis" value="5000" />
+                      <span class="check-label">Tumis Buncis</span>
+                      <span class="check-price tabular-nums">Rp 5.000</span>
+                    </label>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="sayur" data-nama="Perkedel Kentang" value="4000" />
+                      <span class="check-label">Perkedel Kentang</span>
+                      <span class="check-price tabular-nums">Rp 4.000</span>
+                    </label>
+                  </div>
+
+                  <div class="custom-group-box">
+                    <h4>Dessert &amp; Minuman</h4>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="dessert" data-nama="Puding Buah" value="4000" />
+                      <span class="check-label">Puding Buah</span>
+                      <span class="check-price tabular-nums">Rp 4.000</span>
+                    </label>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="dessert" data-nama="Es Teh Manis" value="3000" />
+                      <span class="check-label">Es Teh Manis</span>
+                      <span class="check-price tabular-nums">Rp 3.000</span>
+                    </label>
+                    <label class="custom-check-item">
+                      <input type="checkbox" class="custom-menu-checkbox" data-kategori="dessert" data-nama="Air Mineral" value="2000" />
+                      <span class="check-label">Air Mineral</span>
+                      <span class="check-price tabular-nums">Rp 2.000</span>
+                    </label>
+                  </div>
+                </div>
+                <span class="field-error" id="error-custom" aria-live="polite"></span>
+              </div>
+
+              <!-- Identitas Pemesan -->
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="nama-pemesan">Nama Pemesan <span class="required">*</span></label>
+                  <input
+                    type="text"
+                    id="nama-pemesan"
+                    name="namaPemesan"
+                    placeholder="Contoh: Siti Rahmawati"
+                    required
+                  />
+                  <span class="field-hint">Nama penanggung jawab acara atau instansi.</span>
+                  <span class="field-error" id="error-nama" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email-pemesan">Email <span class="required">*</span></label>
+                  <input
+                    type="email"
+                    id="email-pemesan"
+                    name="emailPemesan"
+                    placeholder="contoh@instansi.ac.id"
+                    required
+                  />
+                  <span class="field-hint">Untuk pengiriman ringkasan pesanan.</span>
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="telepon-pemesan">Nomor Telepon / WhatsApp <span class="required">*</span></label>
+                  <input
+                    type="tel"
+                    id="telepon-pemesan"
+                    name="teleponPemesan"
+                    placeholder="081234567890 atau 6281234567890"
+                    required
+                  />
+                  <span class="field-hint">Awali dengan 08 atau 62 (10–14 digit angka).</span>
+                  <span class="field-error" id="error-telepon" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="jumlah-porsi">Jumlah Pesanan (Porsi) <span class="required">*</span></label>
+                  <input
+                    type="number"
+                    id="jumlah-porsi"
+                    name="jumlahPorsi"
+                    min="10"
+                    step="1"
+                    value="20"
+                    required
+                  />
+                  <span class="field-hint">Minimal pemesanan 10 porsi per pesanan.</span>
+                  <span class="field-error" id="error-jumlah" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <!-- Detail Proses Layanan & Acara -->
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="jenis-layanan">Jenis Layanan Penyajian <span class="required">*</span></label>
+                  <select id="jenis-layanan" name="jenisLayanan" required>
+                    <option value="">-- Pilih Jenis Layanan --</option>
+                    <option value="LAYANAN-BOX">Nasi Box / Kemasan Individual (Gratis biaya kemasan)</option>
+                    <option value="LAYANAN-PRASMANAN-LENGKAP">
+                      Prasmanan Lengkap — Pemanas, Piring &amp; Pramusaji (+Rp 150.000 jika &lt; 50 porsi)
+                    </option>
+                    <option value="LAYANAN-DROPOFF">Prasmanan Drop-Off — Antar Wadah Saja (Gratis)</option>
+                  </select>
+                  <span class="field-hint">Prasmanan Lengkap bebas biaya layanan untuk pesanan &ge; 50 porsi.</span>
+                  <span class="field-error" id="error-layanan" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="jenis-acara">Jenis Acara <span class="required">*</span></label>
+                  <select id="jenis-acara" name="jenisAcara" required>
+                    <option value="">-- Pilih Jenis Acara --</option>
+                    <option value="Rapat / Seminar">Rapat / Seminar</option>
+                    <option value="Acara Kampus">Acara Kampus</option>
+                    <option value="Syukuran Keluarga">Syukuran Keluarga</option>
+                    <option value="Hajatan / Pernikahan">Hajatan / Pernikahan</option>
+                    <option value="Lainnya">Lainnya</option>
+                  </select>
+                  <span class="field-hint">Membantu tim kami menyesuaikan kemasan dan perlengkapan.</span>
+                  <span class="field-error" id="error-acara" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="tanggal-acara">Tanggal Acara <span class="required">*</span></label>
+                  <input
+                    type="date"
+                    id="tanggal-acara"
+                    name="tanggalAcara"
+                    required
+                  />
+                  <span class="field-hint">Minimal hari ini atau tanggal mendatang.</span>
+                  <span class="field-error" id="error-tanggal" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="jam-pengiriman">Jam Pengiriman <span class="required">*</span></label>
+                  <input
+                    type="time"
+                    id="jam-pengiriman"
+                    name="jamPengiriman"
+                    value="09:00"
+                    required
+                  />
+                  <span class="field-hint">Waktu hidangan tiba di lokasi acara (WIB).</span>
+                  <span class="field-error" id="error-jam" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="alamat-pengiriman">Alamat Lengkap Pengiriman <span class="required">*</span></label>
+                <textarea
+                  id="alamat-pengiriman"
+                  name="alamatPengiriman"
+                  rows="3"
+                  placeholder="Tuliskan alamat lengkap di Cilegon/Serang beserta nama gedung atau patokan lokasi..."
+                  required
+                ></textarea>
+                <span class="field-hint">Wajib diisi minimal 10 karakter agar kurir mudah menemukan lokasi.</span>
+                <span class="field-error" id="error-alamat" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="catatan-khusus">Catatan Khusus / Tingkat Kepedasan (Opsional)</label>
+                <textarea
+                  id="catatan-khusus"
+                  name="catatanKhusus"
+                  rows="2"
+                  placeholder="Contoh: Sambal dipisah, level pedas sedang, 5 porsi tanpa kacang..."
+                ></textarea>
+                <span class="field-hint">Kosongkan bila tidak ada permintaan khusus.</span>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" id="btn-submit-order" class="btn btn-primary btn-full">
+                  Kirim Pesanan via WhatsApp
+                </button>
+                <button type="button" id="btn-reset-form" class="btn btn-outline">
+                  Reset Form
+                </button>
+              </div>
+            </form>
+
+            <!-- Panel Ringkasan Estimasi Biaya Real-Time -->
+            <aside class="cost-simulator-panel" aria-label="Simulator perhitungan biaya katering">
+              <div class="simulator-header">
+                <h3>Ringkasan Estimasi Biaya</h3>
+                <p>Diperbarui langsung sesuai mode menu, layanan, dan jumlah porsi.</p>
+              </div>
+
+              <dl class="simulator-breakdown">
+                <div class="sim-row">
+                  <dt>Mode Pesanan</dt>
+                  <dd id="sim-mode-nama">Paket Katering</dd>
+                </div>
+                <div class="sim-row sim-detail-row">
+                  <dt>Detail Menu</dt>
+                  <dd id="sim-detail-menu">Belum dipilih</dd>
+                </div>
+                <div class="sim-row">
+                  <dt>Jenis Layanan</dt>
+                  <dd id="sim-jenis-layanan">Belum dipilih</dd>
+                </div>
+                <div class="sim-row">
+                  <dt>Harga per Porsi</dt>
+                  <dd id="sim-harga-satuan" class="tabular-nums">Rp 0</dd>
+                </div>
+                <div class="sim-row">
+                  <dt>Jumlah Pesanan</dt>
+                  <dd id="sim-jumlah-porsi" class="tabular-nums">20 porsi</dd>
+                </div>
+                <div class="sim-row">
+                  <dt>Subtotal Menu</dt>
+                  <dd id="sim-subtotal" class="tabular-nums">Rp 0</dd>
+                </div>
+                <div class="sim-row">
+                  <dt>Biaya Layanan</dt>
+                  <dd id="sim-biaya-layanan" class="tabular-nums">Rp 0 (Gratis)</dd>
+                </div>
+                <div class="sim-row sim-discount-row">
+                  <dt>Diskon Otomatis <span id="sim-diskon-persen" class="sim-discount-tag">0%</span></dt>
+                  <dd id="sim-diskon-nominal" class="tabular-nums">- Rp 0</dd>
+                </div>
+              </dl>
+
+              <div class="simulator-total">
+                <span>Total Akhir Estimasi</span>
+                <strong id="sim-total-akhir" class="tabular-nums">Rp 0</strong>
+              </div>
+
+              <div class="discount-drawer-wrapper">
+                <button
+                  type="button"
+                  id="btn-toggle-diskon"
+                  class="drawer-toggle-btn"
+                  aria-expanded="false"
+                  aria-controls="diskon-drawer"
+                >
+                  Lihat Ketentuan Diskon &amp; Biaya Layanan
+                  <span class="toggle-chevron" aria-hidden="true">+</span>
+                </button>
+                <div id="diskon-drawer" class="discount-drawer-content" style="display: none;">
+                  <ul>
+                    <li><strong>10–49 porsi:</strong> Harga normal standar menu.</li>
+                    <li><strong>50–99 porsi:</strong> Otomatis diskon <strong>10%</strong> dari subtotal menu.</li>
+                    <li><strong>100+ porsi:</strong> Otomatis diskon <strong>15%</strong> dari subtotal menu.</li>
+                    <li><strong>Prasmanan Lengkap:</strong> Tambahan Rp 150.000 jika &lt; 50 porsi, gratis jika &ge; 50 porsi.</li>
+                    <li><strong>Gratis ongkir:</strong> Berlaku untuk wilayah Kota Cilegon &amp; Kota Serang.</li>
+                  </ul>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Daftar Manajemen Pesanan (Tabel & Pencarian Live + Log Aktivitas) -->
+      <section id="daftar-pesanan" class="section section-surface">
+        <div class="container">
+          <div class="section-header-centered">
+            <span class="section-kicker">Manajemen Pesanan Tersimpan</span>
+            <h2>Daftar Pesanan Katering</h2>
+            <div class="heading-accent-bar" aria-hidden="true"></div>
+            <p class="section-desc">
+              Seluruh pesanan yang dikirim tersimpan otomatis di peramban (localStorage). Anda
+              dapat mencari pesanan secara langsung, mengekspor arsip PDF, atau membuka Nota Resmi
+              dengan QRIS pembayaran.
+            </p>
+          </div>
+
+          <div class="orders-toolbar">
+            <div class="search-box-wrapper">
+              <label for="search-pesanan" class="sr-only">Cari nama pemesan, menu, atau alamat</label>
+              <input
+                type="search"
+                id="search-pesanan"
+                class="search-input"
+                placeholder="Cari berdasarkan nama pemesan, menu, layanan, atau alamat..."
+              />
+            </div>
+
+            <div class="orders-summary-group">
+              <div class="summary-stat">
+                <span class="summary-label">Total Pesanan</span>
+                <strong id="total-pesanan-count" class="tabular-nums">0</strong>
+              </div>
+              <div class="summary-stat">
+                <span class="summary-label">Total Porsi</span>
+                <strong id="total-porsi-count" class="tabular-nums">0</strong>
+              </div>
+              <div class="orders-action-buttons">
+                <button type="button" id="btn-ekspor-pdf" class="btn btn-primary">
+                  Ekspor PDF
+                </button>
+                <button type="button" id="btn-cetak-nota" class="btn btn-outline">
+                  Cetak Nota Resmi
+                </button>
+                <button type="button" id="btn-hapus-semua" class="btn btn-danger-outline">
+                  Hapus Semua
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            id="orders-export-status"
+            class="status-banner status-info"
+            role="status"
+            aria-live="polite"
+            style="display: none;"
+          ></div>
+
+          <div class="orders-workspace">
+            <div class="table-card">
+              <div class="table-responsive">
+                <table id="tabel-pesanan" class="orders-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">No</th>
+                      <th scope="col">Pemesan &amp; Alamat</th>
+                      <th scope="col">Jenis &amp; Detail Menu</th>
+                      <th scope="col">Layanan &amp; Jadwal</th>
+                      <th scope="col">Jumlah Porsi</th>
+                      <th scope="col">Total Biaya</th>
+                      <th scope="col">Aksi</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tbody-pesanan"></tbody>
+                </table>
+              </div>
+
+              <div id="empty-orders-state" class="empty-state" style="display: none;">
+                <p id="empty-orders-text">Belum ada pesanan katering yang tersimpan.</p>
+              </div>
+            </div>
+
+            <aside class="activity-log-card" aria-label="Catatan aktivitas sesi">
+              <div class="activity-log-header">
+                <h3>Log Aktivitas Sesi</h3>
+                <span class="log-caption">Pembaruan interaksi langsung</span>
+              </div>
+              <ul id="activity-log-list" class="activity-log-list" aria-live="polite"></ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Testimoni Pelanggan -->
+      <section class="section section-cream">
+        <div class="container">
+          <div class="section-header-centered">
+            <span class="section-kicker">Suara Konsumen Autentik</span>
+            <h2>Ulasan Kejujuran dari Panitia &amp; Keluarga</h2>
+            <div class="heading-accent-bar" aria-hidden="true"></div>
+            <p class="section-desc">
+              Pengalaman nyata penyelenggara rapat kantor, seminar mahasiswa, dan hajatan keluarga
+              di wilayah Cilegon dan Serang bersama Dapur Safa Catering.
+            </p>
+          </div>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <blockquote>
+                “Sebelumnya kami sering khawatir nasi kotak datang terlambat saat rapat bulanan.
+                Bersama Dapur Safa, 85 kotak Paket Rapat tiba 45 menit sebelum acara dimulai dan
+                seluruh tamu memuji ayam bakar madunya yang masih hangat.”
+              </blockquote>
+              <footer class="testimonial-author-row">
+                <span class="author-avatar author-avatar-terracotta" aria-hidden="true">RD</span>
+                <div class="testimonial-author">
+                  <strong>Ratna Dewi</strong>
+                  <span>PT Krakatau Medika, Cilegon · Paket Rapat</span>
+                </div>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <blockquote>
+                “Untuk seminar nasional fakultas sebanyak 160 peserta, diskon 15% sangat membantu
+                anggaran panitia. Takaran lauk di setiap dus seragam dan tidak ada satu pun kotak
+                yang tertukar atau kurang.”
+              </blockquote>
+              <footer class="testimonial-author-row">
+                <span class="author-avatar author-avatar-amber" aria-hidden="true">AF</span>
+                <div class="testimonial-author">
+                  <strong>Ahmad Fauzi</strong>
+                  <span>Fakultas Teknik Untirta, Serang · Seminar</span>
+                </div>
+              </footer>
+            </article>
+
+            <article class="testimonial-card">
+              <blockquote>
+                “Acara syukuran keluarga kami memesan Prasmanan Hajatan untuk 70 porsi. Penataan
+                meja prasmanannya rapi, rendangnya empuk meresap, dan pramusajinya sangat sigap
+                membantu hingga acara selesai.”
+              </blockquote>
+              <footer class="testimonial-author-row">
+                <span class="author-avatar author-avatar-espresso" aria-hidden="true">HW</span>
+                <div class="testimonial-author">
+                  <strong>Hendra Wijaya</strong>
+                  <span>Perumahan PCI, Cilegon · Prasmanan</span>
+                </div>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. FAQ Terpusat + Banner CTA Hangat -->
+      <section id="faq" class="section section-surface">
+        <div class="container">
+          <div class="section-header-centered">
+            <span class="section-kicker">Pertanyaan Umum (FAQ)</span>
+            <h2>Ragu Terkait Rencana Konsumsi Acara Anda?</h2>
+            <div class="heading-accent-bar" aria-hidden="true"></div>
+            <p class="section-desc">
+              Berikut rangkuman pertanyaan yang paling sering diajukan koordinator seminar, admin
+              kantor, dan tuan rumah acara keluarga di Cilegon dan Serang.
+            </p>
+          </div>
+
+          <div class="faq-wrapper">
+            <div class="faq-list">
+              <article class="faq-item">
+                <button type="button" class="faq-question" aria-expanded="false">
+                  <span>Berapa batas minimal pemesanan dan waktu konfirmasi acara?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer" style="display: none;">
+                  <p>
+                    Minimal pemesanan untuk paket Nasi Box mulai dari 10 porsi, Snack Box mulai 15
+                    porsi, dan Prasmanan mulai 30 porsi. Pemesanan disarankan minimal H-2 acara agar
+                    bahan baku segar dapat disiapkan secara optimal.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button type="button" class="faq-question" aria-expanded="false">
+                  <span>Bagaimana cara kerja diskon otomatis hingga 15%?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer" style="display: none;">
+                  <p>
+                    Diskon dihitung otomatis pada formulir pemesanan: pemesanan 50–99 porsi
+                    mendapatkan potongan 10%, sedangkan pemesanan 100 porsi ke atas langsung
+                    mendapatkan potongan 15% dari total harga paket.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button type="button" class="faq-question" aria-expanded="false">
+                  <span>Apakah Dapur Safa Catering melayani gratis antar ke Cilegon dan Serang?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer" style="display: none;">
+                  <p>
+                    Ya, seluruh wilayah Kota Cilegon dan Kota Serang mendapat fasilitas gratis ongkos
+                    kirim dengan armada kurir internal kami untuk menjaga kehangatan dan kerapian
+                    kemasan hingga lokasi acara.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button type="button" class="faq-question" aria-expanded="false">
+                  <span>Apakah menu lauk di dalam paket bisa disesuaikan untuk pantangan makanan?</span>
+                  <span class="faq-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="faq-answer" style="display: none;">
+                  <p>
+                    Tentu bisa. Anda dapat menuliskan permintaan khusus seperti sambal dipisah,
+                    menu tanpa seafood, atau opsi vegetarian pada kolom Catatan di formulir
+                    pemesanan atau memilih mode Custom Menu.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="faq-cta-banner">
+              <div class="faq-cta-copy">
+                <h3>Butuh Racikan Menu Khusus atau Penawaran Panitia?</h3>
+                <p>
+                  Pilih langsung mode Custom Menu atau hitung estimasi anggaran acara Anda secara
+                  transparan lewat formulir pemesanan kami.
+                </p>
+              </div>
+              <a href="#form-pemesanan" class="btn btn-dark-solid">Isi Form Pemesanan</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. Informasi Dapur & Wilayah Layanan -->
+      <section id="kontak" class="section section-peach">
+        <div class="container contact-split-grid">
+          <div class="contact-left-col">
+            <span class="section-kicker">Dengan Akses Strategis</span>
+            <h2>Dapur Produksi Higienis di Pusat Kota Cilegon</h2>
+            <p class="section-desc">
+              Berlokasi strategis di Jombang Wetan, Kota Cilegon, memudahkan pengiriman tepat waktu
+              untuk acara kantor, kampus, maupun hajatan keluarga ke seluruh Cilegon, Anyer,
+              Merak, dan Kota Serang.
+            </p>
+
+            <dl class="contact-info-card">
+              <div class="contact-info-row">
+                <dt>Alamat Lengkap Dapur</dt>
+                <dd>Jl. SA Tirtayasa No. 23, Jombang Wetan, Kota Cilegon, Banten 42411</dd>
+              </div>
+              <div class="contact-info-row">
+                <dt>Jam Operasional</dt>
+                <dd>Setiap Hari · 06.00 – 20.00 WIB</dd>
+              </div>
+              <div class="contact-info-row">
+                <dt>Kontak Resmi &amp; Email</dt>
+                <dd>0812-8823-2410 · dapursafa.catering@gmail.com</dd>
+              </div>
+            </dl>
+
+            <div class="contact-actions">
+              <a href="#form-pemesanan" class="btn btn-primary">Buat Pesanan Katering</a>
+              <a href="#daftar-pesanan" class="btn btn-white-outline">Lihat Daftar Pesanan</a>
+            </div>
+          </div>
+
+          <aside class="coverage-panel-card" aria-label="Cakupan pengiriman dan fasilitas layanan">
+            <div class="coverage-panel-header">
+              <span class="note-overline">Wilayah Layanan &amp; Armada</span>
+              <h3>Cakupan Pengantaran Gratis Ongkir</h3>
+              <p>
+                Armada boks berinsulasi menjaga nasi kotak dan wadah prasmanan tetap hangat hingga
+                tiba di lokasi acara Anda.
+              </p>
+            </div>
+
+            <dl class="coverage-zones-list">
+              <div>
+                <dt>Kota Cilegon &amp; Industri</dt>
+                <dd>Jombang, Purwakarta, Ciwandan, Merak, hingga kawasan Krakatau Steel.</dd>
+              </div>
+              <div>
+                <dt>Kota Serang &amp; Kampus</dt>
+                <dd>Ciceri, Pakupatan, Kemang, Cipocok Jaya, hingga area Kampus Untirta.</dd>
+              </div>
+              <div>
+                <dt>Kawasan Wisata &amp; Pesisir</dt>
+                <dd>Anyer, Cinangka, dan Bojonegara untuk acara gathering atau family outing.</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Resmi 3 Kolom -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-columns">
+          <div class="footer-brand-col">
+            <strong class="footer-brand">Dapur Safa Catering</strong>
+            <p class="footer-tagline">
+              Layanan katering Nusantara higienis, lezat, dan tepat waktu untuk kebutuhan rapat,
+              seminar kampus, dan hajatan keluarga di Cilegon &amp; Serang.
+            </p>
+            <p class="footer-credit">
+              Dikembangkan oleh <strong>Safa Faujil Ihya</strong> · NIM: 241091700319 · Absen 23 ·
+              Tema 23: Website Pemesanan Katering
+            </p>
+          </div>
+
+          <div class="footer-nav-col">
+            <h4>Navigasi</h4>
+            <ul class="footer-links-list">
+              <li><a href="#beranda">Beranda</a></li>
+              <li><a href="#paket">Paket Katering</a></li>
+              <li><a href="#menu-ajax">Variasi Menu</a></li>
+              <li><a href="#form-pemesanan">Form Pemesanan</a></li>
+              <li><a href="#daftar-pesanan">Daftar Pesanan</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact-col">
+            <h4>Hubungi Kami</h4>
+            <ul class="footer-links-list">
+              <li>Jl. SA Tirtayasa No. 23, Jombang Wetan, Kota Cilegon, Banten 42411</li>
+              <li><a href="tel:081288232410">0812-8823-2410</a></li>
+              <li><a href="mailto:dapursafa.catering@gmail.com">dapursafa.catering@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom-bar">
+          <p>&copy; 2026 Dapur Safa Catering · Project UAS Pemrograman Web 1</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal Pratinjau & Cetak Nota Resmi Arsip Panitia -->
+    <dialog id="modal-nota-resmi" class="nota-dialog" aria-labelledby="nota-dialog-title">
+      <div class="nota-dialog-toolbar no-print">
+        <div>
+          <strong id="nota-dialog-title">Pratinjau Nota Resmi &amp; Arsip Panitia</strong>
+          <span>Sumber data langsung dari localStorage peramban</span>
+        </div>
+        <div class="nota-dialog-actions">
+          <button type="button" id="btn-print-modal-nota" class="btn btn-primary">
+            Cetak / Simpan PDF
+          </button>
+          <button type="button" id="btn-download-pdf-from-modal" class="btn btn-outline">
+            Unduh File PDF
+          </button>
+          <button type="button" id="btn-close-nota-modal" class="btn btn-secondary">
+            Tutup
+          </button>
+        </div>
+      </div>
+
+      <article id="nota-resmi-sheet" class="nota-sheet" aria-label="Dokumen Nota Resmi Dapur Safa Catering">
+        <header class="nota-letterhead">
+          <div class="nota-brand-block">
+            <span class="nota-brand-kicker">Dokumen Resmi Arsip Panitia</span>
+            <h2>DAPUR SAFA CATERING</h2>
+            <p>
+              Jl. SA Tirtayasa No. 23, Jombang Wetan, Kota Cilegon, Banten 42411<br />
+              Telp / WhatsApp: 0812-8823-2410 &middot; Email: dapursafa.catering@gmail.com
+            </p>
+          </div>
+          <dl class="nota-meta-list">
+            <div>
+              <dt>Nomor Arsip</dt>
+              <dd id="nota-nomor-arsip" class="tabular-nums">ARSIP-DSC-001</dd>
+            </div>
+            <div>
+              <dt>Tanggal Cetak</dt>
+              <dd id="nota-tanggal-cetak" class="tabular-nums">-</dd>
+            </div>
+            <div>
+              <dt>Sumber Data</dt>
+              <dd>Arsip Tersimpan (localStorage)</dd>
+            </div>
+          </dl>
+        </header>
+
+        <div class="nota-doc-title">
+          <h3>NOTA RESMI &amp; REKAPITULASI PESANAN KATERING</h3>
+          <p>
+            Laporan resmi rincian pesanan katering tersimpan untuk verifikasi anggaran, jadwal
+            pengiriman, dan arsip administrasi panitia acara.
+          </p>
+        </div>
+
+        <div class="nota-summary-strip">
+          <div class="nota-summary-box">
+            <span>Total Pesanan Tersimpan</span>
+            <strong id="nota-total-pesanan" class="tabular-nums">0 Pesanan</strong>
+          </div>
+          <div class="nota-summary-box">
+            <span>Total Porsi Keseluruhan</span>
+            <strong id="nota-total-porsi" class="tabular-nums">0 Porsi</strong>
+          </div>
+          <div class="nota-summary-box is-highlight">
+            <span>Total Nilai Estimasi</span>
+            <strong id="nota-total-nilai" class="tabular-nums">Rp 0</strong>
+          </div>
+        </div>
+
+        <div class="table-responsive nota-table-wrapper">
+          <table class="nota-table">
+            <thead>
+              <tr>
+                <th scope="col">No</th>
+                <th scope="col">Pemesan &amp; Lokasi</th>
+                <th scope="col">Mode &amp; Detail Menu</th>
+                <th scope="col">Layanan &amp; Jadwal</th>
+                <th scope="col">Porsi</th>
+                <th scope="col">Rincian &amp; Total</th>
+              </tr>
+            </thead>
+            <tbody id="nota-tbody-arsip"></tbody>
+            <tfoot>
+              <tr>
+                <td colspan="4"><strong>Grand Total Rekapitulasi Pesanan</strong></td>
+                <td id="nota-footer-porsi" class="tabular-nums"><strong>0 porsi</strong></td>
+                <td id="nota-footer-total" class="tabular-nums"><strong>Rp 0</strong></td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div class="nota-bottom-grid">
+          <section class="nota-qris-card" aria-label="Pembayaran Digital QRIS Resmi">
+            <div class="nota-qris-header">
+              <div>
+                <span class="nota-qris-badge">QRIS</span>
+                <strong>Pembayaran Digital Otomatis</strong>
+              </div>
+              <span class="nota-qris-nmid tabular-nums">NMID: ID20241091700319</span>
+            </div>
+
+            <div class="nota-qris-body">
+              <div
+                id="nota-qris-svg-box"
+                class="nota-qris-svg-box"
+                role="img"
+                aria-label="Kode QRIS Pembayaran Dapur Safa Catering"
+              ></div>
+
+              <div class="nota-qris-info">
+                <p class="nota-qris-merchant">DAPUR SAFA CATERING &middot; CILEGON</p>
+                <div class="nota-qris-control no-print">
+                  <label for="nota-qris-skema">Skema Nominal QRIS:</label>
+                  <select id="nota-qris-skema" name="qrisSkema">
+                    <option value="100" selected>Pelunasan Penuh (100%)</option>
+                    <option value="50">Uang Muka / DP (50%)</option>
+                  </select>
+                </div>
+                <div class="nota-qris-amount-box">
+                  <span id="nota-qris-skema-label">Nominal Tagihan (Pelunasan 100%)</span>
+                  <strong id="nota-qris-nominal" class="tabular-nums">Rp 0</strong>
+                </div>
+                <p class="nota-qris-ref tabular-nums">
+                  Ref. Arsip: <span id="nota-qris-ref">ARSIP-DSC-001</span>
+                </p>
+                <p class="nota-qris-note">
+                  Pindai menggunakan aplikasi mobile banking atau dompet digital berlogo QRIS.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <footer class="nota-signature-grid">
+            <div class="nota-sign-box">
+              <p class="nota-sign-role">Penanggung Jawab Dapur</p>
+              <div class="nota-sign-line"></div>
+              <strong>Safa Faujil Ihya</strong>
+              <span>Dapur Safa Catering &middot; NIM 241091700319</span>
+            </div>
+            <div class="nota-sign-box">
+              <p class="nota-sign-role">Disetujui / Arsip Panitia Acara</p>
+              <div class="nota-sign-line"></div>
+              <strong>Ketua / Sekretaris Panitia</strong>
+              <span>Verifikasi Konsumsi &amp; Anggaran</span>
+            </div>
+          </footer>
+        </div>
+      </article>
+    </dialog>
+  </body>
+</html>
