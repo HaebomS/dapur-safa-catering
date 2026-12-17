@@ -57,5 +57,5 @@ Safa_Faujil_Ihya_241091700319_Catering/
 ├── public/                 # Aset gambar variasi menu katalog AJAX
 └── src/
     └── assets/
-        ├── images/         # Aset foto utama & paket katering
-        └── screenshot/     # Dokumentasi tangkapan layar website
+        └──  images/         # Aset foto utama & paket katering
+        
