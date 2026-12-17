@@ -39,6 +39,12 @@ Proyek Ujian Akhir Semester (UAS) **Pemrograman Web 1** dengan tema **Website Pe
 
 ---
 
+## Video Demonstrasi & Penjelasan Kode
+Simak demonstrasi fitur aplikasi dan penjelasan struktur kode melalui tautan berikut:
+* [Tonton Video Penjelasan Proyek](https://drive.google.com/drive/folders/1K7pBxzBDeqBSc20K3wDCSNVVkzXvidmp?usp=sharing)
+
+---
+
 ## Struktur Folder & Berkas
 
 ```text
